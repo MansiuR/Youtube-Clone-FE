@@ -1,0 +1,64 @@
+/* Your existing .sidebar class remains as is */
+.sidebar {
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  top: 60px;
+  width: 240px; /* Adjusted slightly for standard YT width */
+  background-color: white;
+  z-index: 200;
+  padding-top: 5px;
+  overflow-y: auto; /* Allows scrolling if the list is long */
+}
+
+/* New Sidebar Item Styles */
+.sidebar-link {
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding-left: 24px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.sidebar-link:hover {
+  background-color: rgb(242, 242, 242);
+}
+
+.sidebar-link img {
+  height: 24px;
+  margin-right: 24px;
+}
+
+.sidebar-link div {
+  font-family: Roboto, Arial;
+  font-size: 14px;
+}
+
+.sidebar-label {
+  font-family: Roboto, Arial;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 24px;
+}
+
+.sidebar-divider {
+  border: none;
+  border-top: 1px solid rgb(231, 228, 228);
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+/* Scrollbar styling for a cleaner look */
+.sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background-color: transparent;
+  border-radius: 10px;
+}
+
+.sidebar:hover::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+}
